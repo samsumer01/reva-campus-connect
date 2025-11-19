@@ -1,0 +1,25 @@
+[debug] [2025-11-19T05:13:07.718Z] ----------------------------------------------------------------------
+[debug] [2025-11-19T05:13:07.725Z] Command:       /opt/homebrew/Cellar/node@20/20.19.5/bin/node /opt/homebrew/bin/firebase init
+[debug] [2025-11-19T05:13:07.725Z] CLI Version:   14.25.1
+[debug] [2025-11-19T05:13:07.725Z] Platform:      darwin
+[debug] [2025-11-19T05:13:07.725Z] Node Version:  v20.19.5
+[debug] [2025-11-19T05:13:07.726Z] Time:          Wed Nov 19 2025 10:43:07 GMT+0530 (India Standard Time)
+[debug] [2025-11-19T05:13:07.726Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/iash/Desktop/Reva campus
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
